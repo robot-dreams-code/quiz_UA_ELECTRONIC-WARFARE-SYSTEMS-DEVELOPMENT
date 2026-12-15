@@ -7,7 +7,7 @@
 window.QUIZ_CONFIG = {
   // ID таблиці з її адреси: https://docs.google.com/spreadsheets/d/<ОСЬ_ЦЕЙ_ID>/edit
   // Таблиця має бути відкрита: «Усі, хто має посилання — Читач».
-  sheetId: "",
+  sheetId: "17haPHoUTO-E-hA5WFK35LNBEhRbKZKdPzzOcHQ7q6aI",
 
   // Назви вкладок у таблиці
   tabs: {
@@ -35,7 +35,7 @@ window.QUIZ_CONFIG = {
   // Анонімна статистика: «Сітка курсів» ставить сюди URL хабу під час публікації; вручну — URL веб-застосунку
   // Google Apps Script (scripts/apps-script/README.md).
   // Порожньо — квіз нічого не надсилає. Потік задається в посиланні: …/?stream=2
-  statsUrl: "",
+  statsUrl: "https://rd-quiz-hub.vercel.app/api/stats?quiz=quiz_UA_ELECTRONIC-WARFARE-SYSTEMS-DEVELOPMENT",
 
   source: "live",
 
